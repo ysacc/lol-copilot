@@ -1,0 +1,8 @@
+{
+    "name": "@lol-copilot/shared",
+    "version": "1.0.0",
+    "description": "Shared types for LoL Copilot",
+    "main": "types.ts",
+    "types": "types.ts",
+    "private": true
+}
